@@ -9906,6 +9906,7 @@
   <item component="ComponentInfo{com.asis.izmirimkart/com.asis.izmirimkart.MainActivity}" drawable="izmirim_kart" name="İzmirim Kart" />
   <item component="ComponentInfo{com.pozitron.iscep/com.pozitron.iscep.features.prelogin.splash.SplashActivity}" drawable="iscep" name="İşCep" />
   <item component="ComponentInfo{com.inphase.itv/com.inphase.itv.StartActivity}" drawable="ladb" name="i视 ~~ iShi" />
+  <item component="ComponentInfo{com.wisedu.cpdaily.icqu/com.wisorg.wisedu.login.WelcomeActivity}" drawable="icqu" name="i重大 ~~ iCQU" />
   <item component="ComponentInfo{com.jtexpress.MyClient/com.jtexpress.MyClient.ui.SplashActivity}" drawable="j_and_t" name="J&amp;amp;T" />
   <item component="ComponentInfo{com.msd.JTClient/com.msd.JTClient.ui.SplashActivity}" drawable="j_and_t" name="J&amp;T" />
   <item component="ComponentInfo{com.jt.indonesiaexpress/com.jt.indonesiaexpress.ui.activity.SplashActivity}" drawable="j_and_t" name="J&amp;T CARGO" />
@@ -20036,6 +20037,7 @@
   <item component="ComponentInfo{com.taptap/com.play.taptap.ui.SplashAct}" drawable="taptap" name="TapTap" />
   <item component="ComponentInfo{com.taptap.global/com.play.taptap.ui.SplashAct}" drawable="taptap" name="TapTap" />
   <item component="ComponentInfo{com.taptap.global.lite/com.play.taptap.ui.SplashAct}" drawable="taptap" name="TapTap Lite" />
+  <item component="ComponentInfo{com.tabvoca.app/com.tabvoca.app.MainActivity}" drawable="tapvoca" name="TapVoca" />
   <item component="ComponentInfo{com.target.ui/com.target.apptheming.icon.AppAliasBlack}" drawable="target" name="Target" />
   <item component="ComponentInfo{com.target.ui/com.target.ui.activity.NavigationActivity}" drawable="target" name="Target" />
   <item component="ComponentInfo{com.target.ui/com.target.android.activity.TopLevelNavigationActivity}" drawable="target" name="Target" />
@@ -24484,9 +24486,11 @@
   <item component="ComponentInfo{hello.litiaotiao.app/hello.litiaotiao.app.LauncherActivity}" drawable="li_tiaotiao" name="李跳跳是 ~~ Li Tiaotiao" />
   <item component="ComponentInfo{hello.litiaotiao.app/hello.litiaotiao.app.MainActivity}" drawable="li_tiaotiao" name="李跳跳是 ~~ Li Tiaotiao" />
   <item component="ComponentInfo{jp.lg.tokyo.metro.app/jp.tokyo.tokyopoint.MainActivity}" drawable="tokyo_metropolitan_government" name="東京都公式 ~~ Tokyo Metropolitan Government" />
+  <item component="ComponentInfo{com.huiyou.xiaoding/com.huiyou.xiaoding.launcher.LauncherActivity}" drawable="xiaoding" name="校钉 ~~ Xiaoding" />
   <item component="ComponentInfo{jp.co.rakuten.android/jp.co.rakuten.android.home.RakutenHome}" drawable="rakuten" name="楽天 ~~ Rakuten" />
   <item component="ComponentInfo{jp.co.rakuten.pay/jp.co.rakuten.wallet.activities.StartActivity}" drawable="rakuten_pay" name="楽天ペイ ~~ Rakuten Pay" />
   <item component="ComponentInfo{com.east2west.minimetro.bilibili/com.east2west.unitygame.MainActivity}" drawable="mini_metro" name="模拟地铁 ~~ Mini Metro" />
+  <item component="ComponentInfo{com.xianbei.app/com.xianbei.app.MainActivity}" drawable="heytap_toolbox" name="欢太工具箱 ~~ HeyTap Toolbox" />
   <item component="ComponentInfo{cn.lyric.getter/cn.lyric.getter.launcher}" drawable="generic_shell" name="歌词获取 ~~ Lyric Getter" />
   <item component="ComponentInfo{com.csii.hkb/com.csii.hkb.MainActivity}" drawable="hankou_bank" name="汉口银行 ~~ Hankou Bank" />
   <item component="ComponentInfo{cn.wenyu.bodian/cn.wenyu.bodian.EntryActivity}" drawable="bodian_music" name="波点音乐 ~~ Bodian Music" />
@@ -24573,6 +24577,7 @@
   <item component="ComponentInfo{com.tencent.qqlivei18n.us/com.tencent.qqliveinternational.base.MainActivity}" drawable="tencent_video" name="腾讯视频 ~~ Tencent Video ~~ WeTV" />
   <item component="ComponentInfo{com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity}" drawable="tencent_video" name="腾讯视频 ~~ Tencent Video ~~ WeTV" />
   <item component="ComponentInfo{com.tencent.qqlivei18n/com.google.android.archive.ReactivateActivity}" drawable="tencent_video" name="腾讯视频 ~~ Tencent Video ~~ WeTV" />
+  <item component="ComponentInfo{net.ankio.auto/net.ankio.auto.ui.activity.MainActivity}" drawable="auto_accounting" name="自动记账 ~~ Auto Accounting" />
   <item component="ComponentInfo{com.umetrip.android.msky.app/com.umetrip.android.msky.app.module.startup.SplashActivity}" drawable="umetrip" name="航旅纵横 ~~ Umetrip" />
   <item component="ComponentInfo{jp.co.obunsha.eigonotomo/jp.co.obunsha.eigonotomo.activity.SplashActivity}" drawable="eigo_no_tomo" name="英語の友 ~~ Eigo no Tomo" />
   <item component="ComponentInfo{com.panpandada.you/com.panpandada.you.MainActivity}" drawable="monet_lines_icons" name="莫奈线条 ~~ Monet Lines Icons" />
